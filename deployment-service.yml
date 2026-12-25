@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: tetris
-        image: shaikmustafa/dm
+        image: shaikmustafa/ananth:v1
         ports:
         - containerPort: 80   
 
